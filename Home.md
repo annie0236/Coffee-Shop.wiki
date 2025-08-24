@@ -1,4 +1,4 @@
-🛒 Shopping System (hw5)
+🛒 Shopping System
 📌 專案介紹
 
 本專案是一個使用 Java + MySQL 開發的購物系統，搭配 Eclipse + Maven 架構，並採用 MVC 與 DAO Pattern 設計。
